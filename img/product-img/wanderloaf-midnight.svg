@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <rect width="600" height="700" fill="#e3e7f2"/>
+  <!-- top handle -->
+  <path d="M255 130 Q300 80 345 130" stroke="#222d4c" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <!-- straps peeking out -->
+  <rect x="160" y="200" width="26" height="330" rx="13" fill="#222d4c"/>
+  <rect x="414" y="200" width="26" height="330" rx="13" fill="#222d4c"/>
+  <!-- body -->
+  <rect x="175" y="130" width="250" height="440" rx="90" fill="#2f3e66"/>
+  <!-- lid -->
+  <path d="M175 230 Q175 130 300 130 Q425 130 425 230 L425 260 L175 260 Z" fill="#222d4c"/>
+  <!-- buckle -->
+  <rect x="285" y="245" width="30" height="40" rx="6" fill="#f2c14e"/>
+  <!-- front pocket -->
+  <rect x="215" y="380" width="170" height="150" rx="40" fill="#222d4c"/>
+  <path d="M230 410 L370 410" stroke="#f2c14e" stroke-width="6" stroke-linecap="round"/>
+  <!-- little fox-ish pebble patch -->
+  <ellipse cx="300" cy="330" rx="34" ry="24" fill="#ffffff" opacity="0.85"/>
+  <circle cx="290" cy="326" r="4" fill="#222d4c"/><circle cx="310" cy="326" r="4" fill="#222d4c"/>
+  <path d="M292 338 Q300 344 308 338" stroke="#222d4c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- shadow -->
+  <ellipse cx="300" cy="600" rx="150" ry="14" fill="#000" opacity="0.08"/>
+</svg>
