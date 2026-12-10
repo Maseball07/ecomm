@@ -1,0 +1,55 @@
+/* Pebblefox Outfitters: small style tweaks on top of the Essence template. */
+
+.demo-banner {
+    background: #2f3e66;
+    color: #fff;
+    text-align: center;
+    font-size: 13px;
+    padding: 6px 10px;
+}
+
+/* Text logo instead of the template's image logo */
+.pebblefox-logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #e07a3f !important;
+    letter-spacing: 1px;
+}
+.pebblefox-logo span {
+    font-weight: 400;
+    color: #4a6340;
+    margin-left: 6px;
+    font-size: 16px;
+}
+.pebblefox-logo.light { color: #f2c14e !important; }
+
+/* Hero text is dark because the hero picture is light */
+.welcome_area .hero-content h6,
+.welcome_area .hero-content h2 { color: #2f3e66; }
+.hero-pack { max-height: 520px; width: auto; border-radius: 24px; }
+
+.feature-icon { font-size: 40px; color: #e07a3f; margin-bottom: 15px; }
+.color-card { width: 100%; max-width: 300px; border-radius: 16px; }
+.pb-80 { padding-bottom: 80px; }
+
+/* Product page */
+.single_product_thumb img { width: 100%; border-radius: 16px; }
+.product-specs { margin-top: 20px; }
+.product-specs li { margin-bottom: 6px; color: #787878; }
+
+/* Checkout */
+.demo-note { font-size: 13px; color: #787878; }
+.order-message {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e8efe0;
+    border-radius: 6px;
+    color: #4a6340;
+}
+.footer-note { color: #b5b5b5; }
+
+/* Keep the menu on one line */
+.classynav ul { display: flex; flex-wrap: nowrap; white-space: nowrap; }
+.classy-navbar .nav-brand.pebblefox-logo { margin-right: 40px; }
+.single_product_thumb { text-align: center; }
+.single_product_thumb img { max-width: 480px; margin: 40px auto; }
